@@ -1,11 +1,16 @@
 import { Injectable } from '@nestjs/common';
 import { CreateUserDto } from './dto/create-user.dto.js';
 import { UpdateUserDto } from './dto/update-user.dto.js';
+import { loginDto } from './dto/loginDto.js';
 
 @Injectable()
 export class UserService {
   create(createUserDto: CreateUserDto) {
     return 'This action adds a new user';
+  }
+
+  login(loginDto:loginDto){
+    return 'this action is login'
   }
 
   findAll() {
